@@ -1,116 +1,90 @@
-# imageDrop Support
+# Mactiva Support
 
-Welcome to imageDrop Support!
+Welcome to Mactiva Support.
 
-imageDrop makes it easy to scan documents, capture photos, and transfer images and files from your iPhone to your Mac.
-
-If you need help setting up imageDrop or troubleshooting a transfer, you'll find the information you need below.
+Mactiva is a macOS utility app that helps you clean up your Mac and improve its performance. This page explains how to install Mactiva, what its features do, and how to get help.
 
 ## Getting Started
 
-### 1. Install imageDrop on your iPhone
+### Install Mactiva
 
-Download imageDrop from the Apple App Store and open the application.
+1. Open the **Mac App Store** on your Mac.
+2. Search for **Mactiva**.
+3. Select **Get** or **Download** to install the app.
+4. Open Mactiva from **Applications** or Launchpad.
 
-### 2. Install imageDrop Bridge on your Mac
+Mactiva runs on your Mac. Some features need **Full Disk Access** to scan protected files. You can turn on Full Disk Access in **System Settings > Privacy & Security**. You can use Mactiva without this permission, but some scan results will be skipped.
 
-Install and launch imageDrop Bridge on your Mac. It runs in the macOS menu bar and provides the connection service for receiving files.
-Files are stored locally in the Mac.
+## Main Features
 
-![The imageDrop Bridge menu open in the macOS menu bar, showing Open Admin Page, Pair iPhone, Stop Server and Open Uploads Folder](images/mac_menubar.png)
+Mactiva groups its tools into sections in the sidebar.
 
-### 3. Pair your iPhone with your Mac
+### Care
 
-1. Open imageDrop Bridge from the macOS menu bar.
-2. Create a new paring QR code in the "Devices" page of the Bridge.
-3. Open imageDrop ios app and scan the QR code.
-4. Approve the paring request in the "Devices" page of the Bridge
+- **Overview:** Shows scan results and storage categories, such as caches and large or old files.
+- **Protection:** Protection tools for your Mac.
+- **Performance:** Shows CPU and memory use, and lets you review running apps and processes.
+- **Apple Features:** Tools for features built into macOS.
 
-![The imageDrop Bridge Admin Devices page, showing a pairing QR code with a New pairing code button and a waiting iPhone request with Approve and Reject buttons](images/pairing.png)
+### Applications
 
-<img src="images/phone_pairing.PNG" alt="The imageDrop iPhone app showing the Connect to your Mac screen, with a Scan pairing code button and a field to paste the pairing code" width="300">
+- **Uninstaller:** Finds installed apps so you can remove them.
+- **App Updates:** Shows apps that have updates available.
+- **Leftovers:** Finds files that apps leave behind.
 
-### 4. Start transferring files
+### Storage
 
-Once paired, you can use imageDrop on your iPhone to scan documents, capture photos, and transfer supported files to your Mac.
+- **Storage Advisor:** Shows the largest folders and the space you can recover.
+- **Cleanup:** Finds System Junk, User Cache, Mail Files, Trash Bins, and Large & Old Files.
+- **Developer Cleanup:** Finds AI Apps, Xcode Junk, Brew Cache, Node Cache, Dev Tool Caches, Docker Cache, Rust Targets, and Node Modules.
 
-- **Camera screen:** scan documents and capture photos with your iPhone, then transfer them straight to your Mac.
-- **Upload screen:** transfer files and photos that already exist on your iPhone to your Mac.
+### Battery
 
-<p>
-  <img src="images/iphone_home.PNG" alt="The imageDrop home screen on iPhone, showing the connected Mac and the Home, Camera, Upload and Mail tabs" width="265">
-  <img src="images/camera_send.PNG" alt="The Start a batch screen with an empty Batch name field and the Camera tab selected" width="265">
-  <img src="images/upload_send.PNG" alt="The Start a batch screen with a batch name entered, Delete after send switched on, and Create Batch, Files and Photos buttons" width="265">
-</p>
+- **Battery Center:** Shows battery information for your Mac.
 
-## Frequently Asked Questions
+### Permissions
 
-### What is imageDrop Bridge?
+- **Permission Auditor:** Shows which apps can use the camera, microphone, Accessibility, and Full Disk Access. It also provides shortcuts to the related macOS settings.
 
-imageDrop Bridge is the macOS companion application. It runs in the menu bar and allows your iPhone to connect to your Mac and transfer files.
+### Tools
 
-### Do I need to install imageDrop Bridge?
+- **Space Explorer:** Shows how your disk space is used.
+- **Duplicate Finder:** Finds duplicate files on your Mac.
+- **Similar Photos:** Finds photos that look alike.
 
-Yes. The macOS companion application is required to receive files on your Mac.
+## How Cleanup Works
 
-### Why can't my iPhone connect to my Mac?
+1. Scan your Mac.
+2. Review the items that Mactiva finds.
+3. Select only the items you want to remove.
+4. Confirm the action.
 
-Please check the following:
+Mactiva removes files and stops processes only after you confirm. Deleted files cannot be recovered. Check your selection before you confirm.
 
-- Make sure imageDrop Bridge is running on your Mac.
-- Make sure the server is started in imageDrop Bridge.
-- Make sure your iPhone and Mac can communicate over the network.
-- Check whether your firewall or network security settings are blocking the connection.
-- Try restarting imageDrop Bridge and pairing again.
+## Privacy
 
-### Where are my transferred files stored?
-
-Transferred files are grouped by batch and saved in the uploads folder configured by imageDrop Bridge. There are two ways to open a batch's folder:
-
-- **From the menu bar:** choose **Open Uploads Folder** from the imageDrop Bridge menu.
-
-    <img src="images/open_uploads.png" alt="The imageDrop Bridge menu in the macOS menu bar, with Open Uploads Folder highlighted" width="320">
-
-- **From the Batches page:** select **Open** on the row of the batch you want.
-
-    ![The imageDrop Bridge Admin Batches page, listing each received batch with its file count, size and date, and an Open button on every row](images/open_batch.png)
-
-### Is an internet connection required?
-
-The connection requirements depend on your network configuration. For local network transfers, your iPhone and Mac need to be able to communicate with each other.
-
-## Troubleshooting
-
-If you experience problems:
-
-1. Restart imageDrop on your iPhone.
-2. Restart imageDrop Bridge on your Mac.
-3. Make sure the imageDrop Bridge server is running.
-4. Verify that your devices can communicate over the network.
-5. Try pairing your devices again if necessary.
-
-If the problem persists, contact our support team.
+Mactiva runs locally on your Mac. It does not send your scanned files or scan results to us. Read the [Privacy Policy](privacy/privacy.md) for details.
 
 ## Contact Support
 
-Need additional help? We would be happy to hear from you.
+Need more help? We would be happy to help.
 
 **Email:** wenhao.lin@gmail.com
 
-When contacting support, please include:
+When you contact support, please include:
 
-- Your iPhone model and iOS version.
 - Your Mac model and macOS version.
-- The version of imageDrop and imageDrop Bridge.
+- The version of Mactiva.
 - A description of the issue.
+- The steps that led to the issue.
 - Screenshots or error messages, if available.
 
-## About imageDrop
+## About Mactiva
 
-imageDrop is designed to make transferring documents, photos, and files between your iPhone and Mac simple and convenient.
+Mactiva is designed to clean up your Mac, improve system efficiency, and keep your Mac running smoothly.
 
-Thank you for using imageDrop!
+Thank you for using Mactiva!
 
 ---
 
-© 2026 imageDrop. All rights reserved.
+© 2026 Mactiva. All rights reserved.

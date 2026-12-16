@@ -1,125 +1,92 @@
 # Privacy Policy
 
-**Effective Date:** November 11, 2026
+**Effective date:** December 16, 2026
 
-Welcome to imageDrop. Your privacy is important to us. This Privacy Policy explains how imageDrop and its macOS companion application, imageDrop Bridge, handle your information when you use our applications.
+This Privacy Policy explains how Mactiva handles information when you use the Mactiva macOS application ("Mactiva", "we", "us", or "our").
 
-## 1. About imageDrop
+## 1. About Mactiva
 
-imageDrop is an application that allows users to scan documents, capture photos, and transfer images and files from an iPhone to a Mac using a paired-device connection.
+Mactiva is a macOS application that helps you free disk space and improve the performance of your Mac. Its features include finding caches, large and old files, leftover files, duplicate and similar photos, and unused applications. It also shows running processes, battery information, and app permission records.
 
-imageDrop consists of:
+## 2. Information Mactiva Accesses
 
-- **imageDrop for iOS:** Used to scan documents, capture photos, select files, and initiate transfers.
-- **imageDrop Bridge for macOS:** A companion application that receives files from paired iPhones.
+With your permission, Mactiva accesses the following information on your Mac:
 
-## 2. Information We Access and Process
+- **Files and folders:** Files, caches, logs, application data, and large or old files. Full Disk Access is optional and is needed to scan protected locations.
+- **Applications and startup items:** Installed applications, background items, and login items.
+- **Performance data:** Running processes, CPU use, memory use, and battery information.
+- **Permission records:** Records that show which apps can use the camera, microphone, Accessibility, and Full Disk Access. Mactiva reads these records only to show them to you. It does not turn permissions on or off.
+- **Photos:** Photos you choose to include when you use Duplicate Finder or Similar Photos. The comparison happens on your Mac.
+- **App data:** Settings, scan history, and local snapshots that Mactiva saves on your Mac.
 
-### Photos, Documents, and Files
+Mactiva does not ask for your name, email address, or an account. It does not collect your contacts, location, or browsing history.
 
-When you use imageDrop, the application may access photos, camera images, scanned documents, and files that you choose to transfer.
+## 3. How Information Is Used
 
-This information is used solely to provide the application's scanning, capture, and file-transfer functionality.
+All scanning and analysis runs locally on your Mac. Mactiva uses the information it accesses only to:
 
-Your files are transferred to your paired Mac and stored in the destination folder configured by imageDrop Bridge.
+- Show scan results, storage estimates, and performance data.
+- Let you review the items that Mactiva finds.
+- Delete files or stop processes after you select them and confirm the action.
+- Remember your settings and recent scan summaries.
+- Provide the app's features and maintain your app installation.
 
-We do not use your personal documents or photos for advertising or sell them to third parties.
-
-### Camera and Photo Library Access
-
-imageDrop may request permission to access your camera or photo library.
-
-- Camera access is used to capture photos and scan documents.
-- Photo library access is used to let you select photos for transfer.
-
-You can manage these permissions through your iPhone's Settings.
-
-### Device Pairing and Connection Information
-
-When pairing your iPhone with a Mac, imageDrop may process technical information required to establish and maintain the connection, such as:
-
-- Device pairing information.
-- Network connection information, including IP addresses.
-- Connection and certificate information used by the pairing and transfer process.
-
-This information is used to establish connections between your paired devices and support file transfers.
-
-## 3. How Your Information Is Used
-
-Information accessed or processed by imageDrop is used to:
-
-- Capture photos and scan documents.
-- Select and prepare files for transfer.
-- Pair your iPhone with your Mac.
-- Transfer files to your paired Mac.
-- Maintain and troubleshoot device connections.
-
-We do not use your documents, photos, or transferred files to build advertising profiles.
+We do not use your files, photos, scan results, or usage data for advertising, profiling, or any other purpose.
 
 ## 4. Data Storage and Retention
 
-imageDrop is designed for direct file transfers between your iPhone and your paired Mac.
+Mactiva does not send your scanned files, file contents, scan results, or permission records to us. We do not store this information on our servers.
 
-Transferred files are stored in the uploads folder configured by imageDrop Bridge on your Mac.
+Settings, scan history, and local snapshots stay on your Mac. Mactiva keeps this local data until you delete it in the app or uninstall Mactiva.
 
-Unless otherwise stated by a feature you choose to use, imageDrop does not upload your transferred documents or photos to an imageDrop-operated cloud storage service.
-
-Files remain on your devices until you delete them.
-
-You can delete transferred files from the uploads folder on your Mac. You can also remove locally stored application data by deleting the relevant files or uninstalling the application, subject to any files you have separately saved outside the application.
+When you confirm a cleanup action, Mactiva deletes the selected items from your Mac. Deleted items cannot be recovered. Items that you do not select remain unchanged.
 
 ## 5. Data Sharing and Third Parties
 
-We do not sell, rent, or trade your personal information.
+We do not sell, rent, trade, or share your personal information. We do not share your scanned files, photos, or scan results with advertisers, data brokers, or other third parties.
 
-We do not share your documents, photos, or transferred files with advertisers or data brokers.
-
-Your files are transferred to the Mac that you pair with imageDrop. Anyone with access to that Mac or its configured uploads folder may be able to access the transferred files.
-
-If future versions integrate third-party services, analytics, or other data-processing providers, this Privacy Policy will be updated to describe the relevant practices.
+Because Mactiva does not send your scanned data to us, we cannot share that data with others. If we use a service provider to help run Mactiva, we will require that provider to protect your information and will describe the service in this policy.
 
 ## 6. Network Connections and Security
 
-imageDrop uses network connections to communicate between your iPhone and your paired Mac.
+Mactiva is designed to work on your Mac without an account. Scans, analysis, and cleanup run locally, and the core features do not require an internet connection. Mactiva does not send your scanned files, file contents, scan results, or permission records over the network.
 
-We take reasonable measures to protect information handled by the applications. Users should keep their devices and operating systems updated and only pair with trusted computers.
+Mactiva may use a network connection for limited functions, such as checking for app updates. Any such connection does not include the contents of your scanned files or your scan results. We will update this policy if Mactiva adds a feature that sends other data over the network.
 
-You are responsible for maintaining appropriate security on your iPhone, Mac, and local network.
+We use reasonable measures to protect Mactiva and the data it stores locally. You are responsible for the security of your Mac, your user account, and your backups. Keep macOS updated and use a strong login password. No method of storage or transmission is completely secure.
 
 ## 7. Permissions and Your Choices
 
-You can control the permissions granted to imageDrop through your iPhone settings, including:
+You control app permissions in **System Settings > Privacy & Security** on your Mac. Mactiva may ask you to grant Full Disk Access so that it can scan protected locations. If you do not grant a permission, some features may show fewer results or may not work.
 
-- Camera access.
-- Photo library access.
-- Local network access, where applicable.
+The Permission Auditor feature shows permission records and provides shortcuts to System Settings. It does not change permissions for you.
 
-You may revoke these permissions at any time. Some application features may not work without the permissions they require.
+You choose which items to remove and which processes to stop. Mactiva acts only after you confirm the action. You can skip any item, stop using Mactiva at any time, or uninstall the app. Removing local app data deletes your settings and scan history from your Mac.
 
 ## 8. Children's Privacy
 
-imageDrop is not specifically designed for children under the age of 13.
+Mactiva is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
 
-We do not knowingly collect personal information from children under 13 through an imageDrop-operated account or online service.
+Mactiva runs locally and does not require an account, so we do not collect personal information from children through the app. If you believe that a child has sent personal information to us, please contact us and we will delete it.
 
-If you believe that a child has provided personal information to us, please contact us so that we can review the matter.
+## 9. Your Rights
 
-## 9. Changes to This Privacy Policy
+Because Mactiva does not send your scanned data to us, we generally do not hold personal information about you. If you contact us for support, we receive your email address and the contents of your message. You may ask us to access, correct, or delete that information.
 
-We may update this Privacy Policy from time to time to reflect changes to imageDrop, our data-handling practices, or applicable requirements.
+Depending on where you live, you may have other rights over your personal information, such as the right to object to its use or to request a copy. To make a request, contact us using the details in Section 11. We do not sell personal information.
 
-Any updated version will be published on this page with a revised effective date.
+## 10. Changes to This Privacy Policy
 
-## 10. Contact Us
+We may update this Privacy Policy to reflect changes to Mactiva, our data practices, or legal requirements. We will publish the updated version on this page and change the effective date. Please review the policy after an update.
 
-If you have questions, concerns, or requests regarding this Privacy Policy or imageDrop's privacy practices, please contact us:
+## 11. Contact Us
+
+If you have questions, concerns, or requests about this Privacy Policy or Mactiva's privacy practices, please contact us:
 
 **Email:** wenhao.lin@gmail.com
 
-**Application:** imageDrop
-
-**Companion Application:** imageDrop Bridge
+**Application:** Mactiva
 
 ---
 
-© 2026 imageDrop. All rights reserved.
+© 2026 Mactiva. All rights reserved.
